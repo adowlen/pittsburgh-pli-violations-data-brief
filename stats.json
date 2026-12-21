@@ -1,0 +1,152 @@
+{
+ "pli": {
+  "rows": 653152,
+  "unique_cases": 190645,
+  "unique_parcels": 57671,
+  "date_min": "2020-06-01",
+  "date_max": "2026-10-18",
+  "rows_missing_date": 213124,
+  "status_counts": {
+   "Closed": 598559,
+   "In Court": 40711,
+   "In Violation": 7683,
+   "Clean & Lien": 5330,
+   "Ready to Close": 541,
+   "Under Investigation": 158,
+   "Cancelled": 144,
+   "Appealed": 26
+  },
+  "outcome_counts": {
+   "NaN": 213124,
+   "Violation Found": 186758,
+   "Violation Resolved": 80517,
+   "No Violation Found": 65818,
+   "Taking Case To Court": 41217,
+   "Filing Court Paperwork": 40224,
+   "Case Voided": 10150,
+   "Sending back to 311 to Assign to Another Department": 6146,
+   "DPW to Correct Issue": 5517,
+   "Follow-up Investigation Scheduled": 2391
+  },
+  "case_type_counts": {
+   "Weeds/Debris": 133103,
+   "Vacant Building": 74259,
+   "Refuse Violations": 66997,
+   "Building Maintenance": 52603,
+   "Fire Safety System Issue": 43999,
+   "Refuse or Recycling Violations": 42963,
+   "Building Without a Permit": 37744,
+   "Weeds and Debris": 25680,
+   "Weeds or Debris": 18054,
+   "Broken Sidewalk": 14871
+  },
+  "top_violation_sections": {
+   "NaN": 494806,
+   "Weeds:": 17579,
+   "Accumulation of rubbish and garbage:": 10533,
+   "Accumulation of Municipal Waste and Recyclables ": 9612,
+   " Unsafe Structure:": 7441,
+   " Vacant Structures and Land:": 7324,
+   "Record Not Provided": 6878,
+   "Municipal and Recyclables Storage and Containers": 6764,
+   "Municipal Waste and Recyclables Collection (timing)": 6471,
+   "WEED AND GRASS - Duty to Destroy Noxious Weed, Mow Grass": 5909,
+   "Permit Required": 4427,
+   "Municipal and Recyclables Storage and Containers (storage away from right of way)": 4194
+  },
+  "cases_by_year": {
+   "2020.0": 23853,
+   "2021.0": 47225,
+   "2022.0": 56710,
+   "2023.0": 72041,
+   "2024.0": 74903,
+   "2025.0": 82741,
+   "2026.0": 82555
+  },
+  "case_level_rows": 190645,
+  "cases_unresolved_any_row": 12051,
+  "cases_all_closed": 178594,
+  "cases_with_violation_found": 112126,
+  "cases_with_no_violation_found": 65812,
+  "cases_with_violation_resolved": 79318,
+  "share_cases_violation_found": 0.5881,
+  "share_cases_no_violation_found": 0.3452,
+  "investigation_rows_with_outcome": 440028,
+  "nvf_share_investigation_rows": 0.1496,
+  "vf_share_investigation_rows": 0.4244,
+  "cases_by_first_year": {
+   "2020.0": 11292,
+   "2021.0": 20822,
+   "2022.0": 24162,
+   "2023.0": 29126,
+   "2024.0": 31837,
+   "2025.0": 36883,
+   "2026.0": 36499
+  },
+  "unresolved_cases_by_first_year": {
+   "2020.0": 352,
+   "2021.0": 638,
+   "2022.0": 1032,
+   "2023.0": 972,
+   "2024.0": 1190,
+   "2025.0": 1723,
+   "2026.0": 6138
+  },
+  "unresolved_cases_first_year_pre2023": 2022,
+  "parcels_with_unresolved_case": 9138,
+  "parcels_with_10plus_rows": 19266,
+  "max_rows_one_parcel": 382,
+  "top_neighborhoods_by_cases": [
+   {
+    "neighborhood": "South Side Flats",
+    "rows": 33745,
+    "cases": 13366
+   },
+   {
+    "neighborhood": "South Side Slopes",
+    "rows": 29799,
+    "cases": 12076
+   },
+   {
+    "neighborhood": "Carrick",
+    "rows": 24018,
+    "cases": 6874
+   },
+   {
+    "neighborhood": "Brookline",
+    "rows": 20518,
+    "cases": 6288
+   },
+   {
+    "neighborhood": "Mount Washington",
+    "rows": 21528,
+    "cases": 6079
+   },
+   {
+    "neighborhood": "Hazelwood",
+    "rows": 23294,
+    "cases": 5635
+   },
+   {
+    "neighborhood": "Squirrel Hill South",
+    "rows": 16443,
+    "cases": 5248
+   },
+   {
+    "neighborhood": "Central Oakland",
+    "rows": 14022,
+    "cases": 5010
+   },
+   {
+    "neighborhood": "Beechview",
+    "rows": 17188,
+    "cases": 4928
+   },
+   {
+    "neighborhood": "South Oakland",
+    "rows": 13533,
+    "cases": 4679
+   }
+  ]
+ }
+}
